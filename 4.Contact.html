@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us</title>
+    <style>
+        body{
+            margin:0;
+            font-family: Arial;
+            background:#f4f4f4;
+        }
+
+        .header{
+            background:#0b2c48;
+            color:white;
+            text-align:center;
+            padding:20px;
+            font-size:26px;
+        }
+
+        .container{
+            width:70%;
+            margin:auto;
+            padding:40px 0;
+            background:white;
+            padding:30px;
+        }
+
+        input, textarea{
+            width:100%;
+            padding:8px;
+            margin:10px 0;
+        }
+
+        button{
+            background:gold;
+            border:none;
+            padding:10px;
+            font-weight:bold;
+            cursor:pointer;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="header">
+    Contact
+</div>
+
+<div class="container">
+
+    <h2>📍 Our Details</h2>
+    <p><b>Address:</b>Murud Beach,Murud,Maharashtra</p>
+    <p><b>Phone:</b> +91 9876543210</p>
+    <p><b>Email:</b> kokanpride@gmail.com</p>
+
+    <h2>📩 Send Us Message</h2>   
+ <form onsubmit="alert('✨Message has been sent successfully!')">
+        <label>Name:</label>
+        <input type="text" required>
+
+        <label>Email:</label>
+        <input type="email" required>
+
+        <label>Message:</label>
+        <textarea rows="5"></textarea>
+
+        <button type="submit">Send Message</button>
+    </form>
+
+</div>
+
+</body>
+</html>

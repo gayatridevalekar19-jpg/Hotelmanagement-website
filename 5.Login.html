@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login</title>
+    <style>
+        body{
+            margin:0;
+            font-family: Arial;
+            background:#0b2c48;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            height:100vh;
+        }
+
+        .login-box{
+            background:white;
+            padding:30px;
+            width:300px;
+            border-radius:8px;
+            text-align:center;
+        }
+
+        input{
+            width:100%;
+            padding:8px;
+            margin:10px 0;
+        }
+
+        button{
+            background:gold;
+            border:none;
+            padding:10px;
+            font-weight:bold;
+            cursor:pointer;
+            width:100%;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="login-box">
+
+    <h2>🔐 Login</h2>
+
+        <form onsubmit="alert('✨You have been logged in successfully!')">
+        <input type="text" placeholder="Username" required>
+        <input type="password" placeholder="Password" required>
+
+        <button type="submit">Login</button>
+    </form>
+
+</div>
+
+</body>
+</html>

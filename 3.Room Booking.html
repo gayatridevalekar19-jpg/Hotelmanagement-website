@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Room Booking</title>
+    <style>
+        body{
+            margin:0;
+            font-family: Arial, sans-serif;
+            background:#f4f4f4;
+        }
+
+        .header{
+            background:#0b2c48;
+            color:white;
+            text-align:center;
+            padding:20px;
+            font-size:26px;
+        }
+
+        .container{
+            width:80%;
+            margin:auto;
+            padding:30px 0;
+        }
+
+        h2{
+            color:#0b2c48;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            margin-bottom:30px;
+            background:white;
+        }
+
+        table, th, td{
+            border:1px solid #ccc;
+        }
+
+        th{
+            background:#0b2c48;
+            color:white;
+            padding:10px;
+        }
+
+        td{
+            padding:10px;
+            text-align:center;
+        }
+
+        form{
+            background:white;
+            padding:20px;
+            border-radius:8px;
+        }
+
+        input, select{
+            width:100%;
+            padding:8px;
+            margin:8px 0;
+        }
+
+        button{
+            background:gold;
+            border:none;
+            padding:10px;
+            cursor:pointer;
+            font-weight:bold;
+        }
+
+        .offer{
+            background:#ffeaa7;
+            padding:10px;
+            margin-bottom:20px;
+            border-left:5px solid orange;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="header">
+    Room Booking
+</div>
+
+<div class="container">
+
+    <h2>🏨 Room Packages</h2>
+
+    <table>
+        <tr>
+            <th>Package</th>
+            <th>Facilities</th>
+            <th>Price / Night</th>
+        </tr>
+        <tr>
+            <td>Standard Room</td>
+            <td>AC, WiFi, TV</td>
+            <td>₹2000</td>
+        </tr>
+        <tr>
+            <td>Deluxe Room</td>
+            <td>AC, WiFi, TV, Breakfast</td>
+            <td>₹3500</td>
+        </tr>
+        <tr>
+            <td>Suite Room</td>
+            <td>Luxury Stay + All Facilities</td>
+            <td>₹6000</td>
+        </tr>
+    </table>
+
+    <div class="offer">
+        🎉 Special Offer: Get 20% discount on bookings above 3 nights!
+    </div>
+
+    <h2>📝 Book Your Room</h2>
+
+    <form onsubmit="alert('✨Booking has been done successfully!')">
+        <label>Full Name:</label>
+        <input type="text" required>
+
+        <label>Email:</label>
+        <input type="email" required>
+
+        <label>Phone Number:</label>
+        <input type="tel" required>
+
+        <label>Select Package:</label>
+        <select>
+            <option>Standard Room</option>
+            <option>Deluxe Room</option>
+            <option>Suite Room</option>
+        </select>
+
+        <label>Check-In Date:</label>
+        <input type="date">
+
+        <label>Check-Out Date:</label>
+        <input type="date">
+
+        <button type="submit">Confirm Booking</button>
+    </form>
+
+</div>
+
+</body>
+</html>

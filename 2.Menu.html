@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Menu</title>
+
+    <style>
+        body{
+            margin:0;
+            font-family: Arial, sans-serif;
+            background:#f4f4f4;
+        }
+
+        .header{
+            background:#0b2c48;
+            color:white;
+            text-align:center;
+            padding:20px;
+            font-size:28px;
+            font-weight:bold;
+        }
+
+        .container{
+            width:85%;
+            margin:auto;
+            padding:30px 0;
+        }
+
+        h2{
+            color:#0b2c48;
+            margin-top:40px;
+        }
+
+        /* Buttons */
+        .menu-buttons{
+            text-align:center;
+            margin-bottom:30px;
+        }
+
+        .menu-buttons button{
+            padding:10px 25px;
+            margin:5px;
+            border:none;
+            cursor:pointer;
+            font-weight:bold;
+            border-radius:5px;
+        }
+
+        .veg-btn{
+            background:green;
+            color:white;
+        }
+
+        .nonveg-btn{
+            background:red;
+            color:white;
+        }
+
+        table{
+            width:100%;
+            border-collapse:collapse;
+            margin-bottom:20px;
+            background:white;
+        }
+
+        table, th, td{
+            border:1px solid #ccc;
+        }
+
+        th{
+            background:#0b2c48;
+            color:white;
+            padding:10px;
+        }
+
+        td{
+            padding:10px;
+            text-align:center;
+        }
+
+        .hidden{
+            display:none;
+        }
+
+    </style>
+</head>
+<body>
+
+<div class="header">
+     Menu Card
+</div>
+
+<div class="container">
+
+    <div class="menu-buttons">
+        <button class="veg-btn" onclick="showVeg()">🌱 Veg</button>
+        <button class="nonveg-btn" onclick="showNonVeg()">🍗 Non-Veg</button>
+    </div>
+
+    <!-- VEG MENU -->
+    <div id="vegMenu">
+
+        <h2>🌱 Starters</h2>
+        <table>
+            <tr><th>Dish</th><th>Description</th><th>Price</th></tr>
+            <tr><td>Tomato Soup</td><td>Fresh tomato soup</td><td>₹120</td></tr>
+            <tr><td>Paneer Tikka</td><td>Grilled cottage cheese</td><td>₹250</td></tr>
+            <tr><td>Veg Spring Roll</td><td>Crispy vegetable rolls</td><td>₹180</td></tr>
+        </table>
+
+        <h2>🌱 Main Course</h2>
+        <table>
+            <tr><th>Dish</th><th>Description</th><th>Price</th></tr>
+            <tr><td>Veg Biryani</td><td>Rice with mixed vegetables</td><td>₹220</td></tr>
+            <tr><td>Paneer Butter Masala</td><td>Creamy tomato gravy</td><td>₹300</td></tr>
+            <tr><td>Dal Fry</td><td>Spiced yellow lentils</td><td>₹180</td></tr>
+        </table>
+
+        <h2>🌱 Desserts</h2>
+        <table>
+            <tr><th>Dish</th><th>Description</th><th>Price</th></tr>
+            <tr><td>Chocolate Cake</td><td>Rich chocolate flavour</td><td>₹180</td></tr>
+            <tr><td>Ice Cream</td><td>Vanilla / Strawberry</td><td>₹90</td></tr>
+            <tr><td>Gulab Jamun</td><td>Traditional Indian sweet</td><td>₹100</td></tr>
+        </table>
+
+        <h2>🌱 Our Special</h2>
+        <table>
+            <tr><th>Dish</th><th>Description</th><th>Price</th></tr>
+            <tr><td>Royal Veg Thali</td><td>Complete Indian platter</td><td>₹450</td></tr>
+            <tr><td>Chef Special Paneer</td><td>Exclusive chef recipe</td><td>₹380</td></tr>
+        </table>
+
+    </div>
+
+    <!-- NON-VEG MENU -->
+    <div id="nonVegMenu" class="hidden">
+
+        <h2>🍗 Starters</h2>
+        <table>
+            <tr><th>Dish</th><th>Description</th><th>Price</th></tr>
+            <tr><td>Chicken Soup</td><td>Hot chicken broth</td><td>₹150</td></tr>
+            <tr><td>Chicken Tikka</td><td>Grilled spicy chicken</td><td>₹320</td></tr>
+            <tr><td>Fish Fingers</td><td>Crispy fried fish</td><td>₹280</td></tr>
+        </table>
+
+        <h2>🍗 Main Course</h2>
+        <table>
+            <tr><th>Dish</th><th>Description</th><th>Price</th></tr>
+            <tr><td>Butter Chicken</td><td>Creamy tomato chicken</td><td>₹380</td></tr>
+            <tr><td>Chicken Biryani</td><td>Spiced rice with chicken</td><td>₹320</td></tr>
+            <tr><td>Mutton Curry</td><td>Traditional mutton gravy</td><td>₹450</td></tr>
+        </table>
+
+        <h2>🍗 Desserts</h2>
+        <table>
+            <tr><th>Dish</th><th>Description</th><th>Price</th></tr>
+            <tr><td>Caramel Custard</td><td>Soft creamy dessert</td><td>₹150</td></tr>
+            <tr><td>Brownie with Ice Cream</td><td>Hot brownie & vanilla scoop</td><td>₹200</td></tr>
+        </table>
+
+        <h2>🍗 Our Special</h2>
+        <table>
+            <tr><th>Dish</th><th>Description</th><th>Price</th></tr>
+            <tr><td>Royal Non-Veg Thali</td><td>Complete non-veg platter</td><td>₹550</td></tr>
+            <tr><td>Chef Special Chicken</td><td>Exclusive chef recipe</td><td>₹420</td></tr>
+        </table>
+
+    </div>
+
+</div>
+
+<script>
+function showVeg(){
+    document.getElementById("vegMenu").classList.remove("hidden");
+    document.getElementById("nonVegMenu").classList.add("hidden");
+}
+
+function showNonVeg(){
+    document.getElementById("nonVegMenu").classList.remove("hidden");
+    document.getElementById("vegMenu").classList.add("hidden");
+}
+</script>
+
+</body>
+</html>
